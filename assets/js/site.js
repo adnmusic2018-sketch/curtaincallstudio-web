@@ -156,7 +156,7 @@ const DICT = {
     "ct.biz.vat": "결제 조건", "ct.biz.vatv": "전 금액 부가세 별도 · 전자세금계산서 발행 가능",
 
     "ft.tagline": "틱톡 라이브 리액션 · 웨딩 AI 모션 영상 스튜디오",
-    "ft.biz": "커튼콜 스튜디오 (운영: 에이디엔뮤직) · 대표 염창준 · 사업자등록번호 156-38-00645",
+    "ft.biz": "커튼콜 스튜디오 (운영: 에이디엔뮤직) · 대표 염창준 · 사업자등록번호 156-38-00645 · 경기 구리시 장자대로1번길 8-9 B1 (교문동)",
     "ft.vat": "전 금액 부가세 별도 · 전자세금계산서 발행 가능",
     "ft.rights": "© 2026 CURTAIN CALL STUDIO. All rights reserved.",
     "ft.top": "맨 위로"
@@ -311,7 +311,7 @@ const DICT = {
     "ct.biz.vat": "Terms", "ct.biz.vatv": "VAT excluded · Korean electronic tax invoice available",
 
     "ft.tagline": "TikTok live reactions · wedding AI motion films",
-    "ft.biz": "Curtain Call Studio (operated by ADN Music) · CEO Yeom Chang-jun · Business Registration No. 156-38-00645",
+    "ft.biz": "Curtain Call Studio (operated by ADN Music) · CEO Yeom Chang-jun · Business Registration No. 156-38-00645 · 8-9 Jangja-daero 1beon-gil, B1, Guri-si, Gyeonggi-do, Korea",
     "ft.vat": "All prices exclude VAT · Korean electronic tax invoice available",
     "ft.rights": "© 2026 CURTAIN CALL STUDIO. All rights reserved.",
     "ft.top": "Back to top"
@@ -466,7 +466,7 @@ const DICT = {
     "ct.biz.vat": "お支払い条件", "ct.biz.vatv": "表示価格はすべて税別・韓国電子税金計算書の発行可",
 
     "ft.tagline": "TikTokライブリアクション・ウェディングAIモーションスタジオ",
-    "ft.biz": "カーテンコールスタジオ（運営：ADNミュージック）・代表 ヨム・チャンジュン・事業者登録番号 156-38-00645",
+    "ft.biz": "カーテンコールスタジオ（運営：ADNミュージック）・代表 ヨム・チャンジュン・事業者登録番号 156-38-00645・京畿道九里市チャンジャ大路1番ギル8-9 B1",
     "ft.vat": "表示価格はすべて税別 · 韓国電子税金計算書の発行可",
     "ft.rights": "© 2026 CURTAIN CALL STUDIO. All rights reserved.",
     "ft.top": "ページ上部へ"
