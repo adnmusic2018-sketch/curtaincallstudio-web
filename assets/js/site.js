@@ -568,7 +568,7 @@ function initLang() {
 }
 
 /* --------------------------- 4. 영상 재생 관리 ----------------------------- */
-const videoState = new Map();
+const manualPaused = new WeakSet();
 
 function playVideo(video, toggle) {
   const p = video.play();
@@ -609,23 +609,16 @@ function initVideos() {
       return;
     }
 
-    videoState.set(video, true);
-    video.addEventListener("pause", () => {
-      videoState.set(video, false);
-      setToggle(toggle, false);
-    });
-    video.addEventListener("play", () => {
-      videoState.set(video, true);
-      setToggle(toggle, true);
-    });
+    video.addEventListener("pause", () => setToggle(toggle, false));
+    video.addEventListener("play", () => setToggle(toggle, true));
 
     toggle.addEventListener("click", () => {
       if (video.paused) {
-        videoState.set(video, true);
+        manualPaused.delete(video);
         playVideo(video, toggle);
       } else {
+        manualPaused.add(video);
         video.pause();
-        videoState.set(video, false);
         setToggle(toggle, false);
       }
     });
@@ -644,11 +637,9 @@ function initVideos() {
       entries.forEach((entry) => {
         const video = entry.target;
         if (entry.isIntersecting) {
-          videoState.set(video, true);
           playVideo(video, null);
         } else {
           video.pause();
-          videoState.set(video, false);
         }
       });
     },
@@ -657,12 +648,17 @@ function initVideos() {
 
   clips.forEach((video) => io.observe(video));
 
-  // The hero film pauses when it scrolls out of view.
+  // The hero film pauses off screen and resumes when it comes back,
+  // unless the visitor paused it themselves.
   if (heroVideo) {
     const heroIo = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (!entry.isIntersecting) { heroVideo.pause(); }
+          if (!entry.isIntersecting) {
+            heroVideo.pause();
+          } else if (!manualPaused.has(heroVideo)) {
+            playVideo(heroVideo, heroToggle);
+          }
         });
       },
       { threshold: 0.05 }
@@ -673,16 +669,12 @@ function initVideos() {
   document.addEventListener("visibilitychange", () => {
     if (document.hidden) {
       [heroVideo, wedVideo, ...clips].forEach((v) => v && !v.paused && v.pause());
-    } else if (heroVideo && !videoStateManuallyPaused(heroVideo)) {
-      playVideo(heroVideo, heroToggle);
-      if (wedVideo && isOnScreen(wedVideo) && !videoStateManuallyPaused(wedVideo)) playVideo(wedVideo, wedToggle);
+    } else {
+      if (heroVideo && isOnScreen(heroVideo) && !manualPaused.has(heroVideo)) playVideo(heroVideo, heroToggle);
+      if (wedVideo && isOnScreen(wedVideo) && !manualPaused.has(wedVideo)) playVideo(wedVideo, wedToggle);
+      clips.forEach((v) => { if (isOnScreen(v)) playVideo(v, null); });
     }
   });
-}
-
-function videoStateManuallyPaused(video) {
-  // The state map only tracks in-view management; a toggle click marks it false.
-  return videoState.get(video) === false;
 }
 
 function isOnScreen(el) {
