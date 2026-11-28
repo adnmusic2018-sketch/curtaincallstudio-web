@@ -12,25 +12,25 @@ const DICT = {
     "a11y.menu": "메뉴",
     "brand.sub": "스튜디오 · 에이디엔뮤직",
 
-    "nav.tiktok": "틱톡 리액션",
+    "nav.tiktok": "라이브 리액션",
     "nav.wedding": "웨딩 모션",
     "nav.pricing": "단가",
     "nav.process": "진행 과정",
     "nav.faq": "FAQ",
     "nav.contact": "견적 문의",
 
-    "hero.label": "SHOWREEL 2026 · 커튼콜 스튜디오",
+    "hero.label": "PORTFOLIO 2026 · 커튼콜 스튜디오",
     "hero.t1": "후원이 터지는 순간,",
     "hero.t2": "방송을 압도하는 15초.",
-    "hero.lead": "라이브 도중 고액 후원과 MVP 랭킹 갱신에 맞춰 OBS·틱톡 라이브 스튜디오 화면에 즉시 송출하는 실시간 리액션 영상. 방송이 끝난 뒤 틱톡·릴스 감사 박제로도 그대로 씁니다.",
+    "hero.lead": "라이브 도중 고액 후원과 새 구독이 들어온 순간, OBS·PRISM 등 방송 송출 화면에 즉시 띄우는 실시간 리액션 영상. 틱톡 라이브는 9:16 세로, SOOP·치지직·트위치·유튜브 라이브는 16:9 가로로 맞춰 드립니다. 방송이 끝난 뒤 감사 박제용 릴스·쇼츠로도 그대로 씁니다.",
     "hero.cta1": "작업물 보기",
     "hero.cta2": "단가 보기",
     "hero.meta1": "10년+ 현업 스튜디오 엔지니어·프로듀서",
     "hero.meta2": "완성 콘셉트 11종",
     "hero.meta3": "9:16 · 16:9 동시 대응",
     "hero.meta4": "전자세금계산서 발행",
-    "hero.cap.k": "SHOWREEL",
-    "hero.cap.v": "WED 01 리빙 스냅 · 실제 납품본 20초 중 7초",
+    "hero.cap.k": "SELECTED WORK",
+    "hero.cap.v": "TIKTOK MVP 04–10 · WEDDING 01–04 납품 스틸",
     "hero.pause": "영상 일시정지",
     "hero.play": "영상 재생",
 
@@ -45,9 +45,14 @@ const DICT = {
     "p3.d": "베이직은 완성된 프리셋 10종 중 하나를 고르고 닉네임·문구만 교체해 여러 편을 빠르게 돌릴 수 있습니다.",
 
     "badge.sample": "SAMPLE · CURTAIN CALL",
-    "tk.label": "TIKTOK LIVE REACTION",
+    "tk.label": "LIVE REACTION",
     "tk.title": "후원이 터진 순간,<br>화면이 먼저 반응합니다.",
-    "tk.desc": "후원 규모와 채널 성격에 맞춰 콘셉트를 고릅니다. 아래 클립은 실제 납품본에서 잘라낸 무음 루프이며, 모든 작업물에는 무단 도용 방지용 샘플 표기가 들어갑니다.",
+    "tk.desc": "후원 규모와 채널 성격에 맞춰 콘셉트를 고릅니다. 틱톡 라이브는 9:16 세로, SOOP·치지직·트위치·유튜브 라이브는 16:9 가로로 맞춰 같은 방식으로 제작합니다. 아래 클립은 실제 납품본에서 잘라낸 무음 루프이며, 모든 작업물에는 무단 도용 방지용 샘플 표기가 들어갑니다.",
+    "tk.where": "어디에 쓰나요?",
+    "tk.badge1": "TikTok LIVE · 9:16 세로",
+    "tk.badge2": "SOOP · 치지직 · Twitch · 16:9",
+    "tk.badge3": "OBS · PRISM 실시간 송출",
+    "tk.badge4": "방송 후 릴스 · 쇼츠 · 클립 박제",
     "tk.c1.n": "네온 보스", "tk.c1.s": "15초 · 3컷 · 시티 네온",
     "tk.c2.n": "로열 프린세스", "tk.c2.s": "15초 · 3컷 · 궁전 세레모니",
     "tk.c3.n": "기프트 폭격", "tk.c3.s": "15초 · 3컷 · 선물·트로피",
@@ -74,8 +79,8 @@ const DICT = {
     "pr.vat": "표시된 모든 금액은 부가세 별도 · 전자세금계산서 발행 가능",
     "vat": "(부가세 별도)",
 
-    "tkA.name": "A · 틱톡 라이브 리액션",
-    "tkA.sub": "9:16 세로 · 15~25초",
+    "tkA.name": "A · 라이브 후원·구독 리액션",
+    "tkA.sub": "TikTok · SOOP · 치지직 · Twitch · YouTube Live",
     "tkA.r1.n": "베이직", "tkA.r1.s": "15초(3컷) · 프리셋 10종 중 택 1 · 닉네임·문구 교체", "tkA.r1.r": "수정 1회 무료 · 추가 15,000원 (부가세 별도)", "tkA.r1.p": "49,000원",
     "tkA.r2.n": "스탠다드", "tkA.r2.s": "15초(3컷) · 맞춤 연출", "tkA.r2.r": "수정 2회 무료 · 추가 20,000원 (부가세 별도)", "tkA.r2.p": "79,000원",
     "tkA.r3.n": "프리미엄", "tkA.r3.s": "25초(5컷) · 풀커스텀 · AI 맞춤 BGM 포함", "tkA.r3.r": "수정 5회 무료 · 추가 25,000원 (부가세 별도)", "tkA.r3.p": "119,000원",
@@ -161,25 +166,25 @@ const DICT = {
     "a11y.menu": "Menu",
     "brand.sub": "Studio · ADN Music",
 
-    "nav.tiktok": "TikTok",
+    "nav.tiktok": "Live reaction",
     "nav.wedding": "Wedding",
     "nav.pricing": "Pricing",
     "nav.process": "Process",
     "nav.faq": "FAQ",
     "nav.contact": "Enquire",
 
-    "hero.label": "SHOWREEL 2026 · CURTAIN CALL STUDIO",
+    "hero.label": "PORTFOLIO 2026 · CURTAIN CALL STUDIO",
     "hero.t1": "The moment a tip storm hits,",
     "hero.t2": "fifteen seconds that own the stream.",
-    "hero.lead": "Real-time reaction clips built for the second a big tip lands or an MVP ranking updates, pushed straight to your OBS or TikTok LIVE Studio canvas. They double as thank-you posts for TikTok and Reels after the stream ends.",
+    "hero.lead": "Real-time reaction clips built for the second a big tip or a new subscription lands, pushed straight onto your OBS or PRISM output. TikTok LIVE runs 9:16 vertical; SOOP, CHZZK, Twitch and YouTube Live run 16:9 landscape, cut the same way. The same clips double as thank-you Reels and Shorts once the stream ends.",
     "hero.cta1": "See the work",
     "hero.cta2": "View pricing",
     "hero.meta1": "10+ years in working studios",
     "hero.meta2": "11 finished concepts",
     "hero.meta3": "9:16 and 16:9 covered",
     "hero.meta4": "Korean VAT invoices",
-    "hero.cap.k": "SHOWREEL",
-    "hero.cap.v": "WED 01 Living Snap · 7s excerpt from a delivered 20s film",
+    "hero.cap.k": "SELECTED WORK",
+    "hero.cap.v": "MVP 04–10 TikTok stills · WED 01–04 wedding frames",
     "hero.pause": "Pause film",
     "hero.play": "Play film",
 
@@ -194,9 +199,14 @@ const DICT = {
     "p3.d": "Basic ships from ten finished presets: swap the nickname and copy, and several clips can run back to back.",
 
     "badge.sample": "SAMPLE · CURTAIN CALL",
-    "tk.label": "TIKTOK LIVE REACTION",
+    "tk.label": "LIVE REACTION",
     "tk.title": "The second the tip lands,<br>the screen reacts first.",
-    "tk.desc": "Pick the concept that fits the size of the tip and the tone of the channel. The clips below are silent loops cut from delivered masters; every portfolio piece carries a sample mark so it cannot be reused as-is.",
+    "tk.desc": "Pick the concept that fits the size of the tip and the tone of the channel. TikTok LIVE is cut 9:16 vertical, while SOOP, CHZZK, Twitch and YouTube Live are cut 16:9 landscape — the same process either way. The clips below are silent loops cut from delivered masters; every portfolio piece carries a sample mark so it cannot be reused as-is.",
+    "tk.where": "Where does it run?",
+    "tk.badge1": "TikTok LIVE · 9:16 vertical",
+    "tk.badge2": "SOOP · CHZZK · Twitch · 16:9",
+    "tk.badge3": "OBS · PRISM live output",
+    "tk.badge4": "Reels · Shorts · clip archives",
     "tk.c1.n": "Neon Boss", "tk.c1.s": "15s · 3 cuts · city neon",
     "tk.c2.n": "Royal Princess", "tk.c2.s": "15s · 3 cuts · palace ceremony",
     "tk.c3.n": "Gift Barrage", "tk.c3.s": "15s · 3 cuts · gifts and trophies",
@@ -223,8 +233,8 @@ const DICT = {
     "pr.vat": "All amounts exclude VAT · Korean electronic tax invoice available",
     "vat": "(VAT excluded)",
 
-    "tkA.name": "A · TikTok live reaction",
-    "tkA.sub": "9:16 vertical · 15–25s",
+    "tkA.name": "A · Live tip and sub reactions",
+    "tkA.sub": "TikTok · SOOP · CHZZK · Twitch · YouTube Live",
     "tkA.r1.n": "Basic", "tkA.r1.s": "15s (3 cuts) · one of ten presets · nickname and copy swap", "tkA.r1.r": "1 free revision · +₩15,000 after (VAT excluded)", "tkA.r1.p": "₩49,000",
     "tkA.r2.n": "Standard", "tkA.r2.s": "15s (3 cuts) · custom direction", "tkA.r2.r": "2 free revisions · +₩20,000 after (VAT excluded)", "tkA.r2.p": "₩79,000",
     "tkA.r3.n": "Premium", "tkA.r3.s": "25s (5 cuts) · full custom · AI-scored BGM included", "tkA.r3.r": "5 free revisions · +₩25,000 after (VAT excluded)", "tkA.r3.p": "₩119,000",
@@ -310,25 +320,25 @@ const DICT = {
     "a11y.menu": "メニュー",
     "brand.sub": "スタジオ · ADNミュージック",
 
-    "nav.tiktok": "TikTokリアクション",
+    "nav.tiktok": "ライブリアクション",
     "nav.wedding": "ウェディング",
     "nav.pricing": "料金",
     "nav.process": "制作の流れ",
     "nav.faq": "FAQ",
     "nav.contact": "お見積り",
 
-    "hero.label": "SHOWREEL 2026 · カーテンコールスタジオ",
+    "hero.label": "PORTFOLIO 2026 · カーテンコールスタジオ",
     "hero.t1": "投げ銭が弾ける瞬間、",
     "hero.t2": "配信を圧倒する15秒。",
-    "hero.lead": "ライブ中に高額投げ銭やMVPランキングの更新が起きた瞬間、OBS・TikTok LIVE Studioの画面へすぐに映せるリアルタイム・リアクション動画。配信後のTikTok・リールの御礼投稿にもそのまま使えます。",
+    "hero.lead": "ライブ中に高額投げ銭や新しいサブスクが入った瞬間、OBS・PRISMなどの配信画面へすぐに映せるリアルタイム・リアクション動画。TikTok LIVEは9:16縦、SOOP・CHZZK・Twitch・YouTube Liveは16:9横に合わせて制作し、配信後の御礼リール・ショートにもそのまま使えます。",
     "hero.cta1": "作品を見る",
     "hero.cta2": "料金を見る",
     "hero.meta1": "現役プロスタジオ歴10年以上",
     "hero.meta2": "完成コンセプト11種",
     "hero.meta3": "9:16・16:9 両対応",
     "hero.meta4": "電子税金計算書 発行可",
-    "hero.cap.k": "SHOWREEL",
-    "hero.cap.v": "WED 01 リビングスナップ・納品済み20秒から7秒",
+    "hero.cap.k": "SELECTED WORK",
+    "hero.cap.v": "TikTok MVP 04〜10・ウェディング 01〜04 納品スチル",
     "hero.pause": "映像を一時停止",
     "hero.play": "映像を再生",
 
@@ -343,9 +353,14 @@ const DICT = {
     "p3.d": "ベーシックは完成済みプリセット10種から選択。ニックネームと文言を差し替えるだけで複数本を回せます。",
 
     "badge.sample": "SAMPLE · CURTAIN CALL",
-    "tk.label": "TIKTOK LIVE REACTION",
+    "tk.label": "LIVE REACTION",
     "tk.title": "投げ銭が弾けた瞬間、<br>画面が先に反応します。",
-    "tk.desc": "投げ銭の規模とチャンネルの雰囲気に合わせてコンセプトを選べます。下のクリップは納品済みマスターから切り出した無音ループで、作品には無断転用防止のサンプル表記が入ります。",
+    "tk.desc": "投げ銭の規模とチャンネルの雰囲気に合わせてコンセプトを選べます。TikTok LIVEは9:16縦、SOOP・CHZZK・Twitch・YouTube Liveは16:9横に合わせ、同じ作り方で制作します。下のクリップは納品済みマスターから切り出した無音ループで、作品には無断転用防止のサンプル表記が入ります。",
+    "tk.where": "どこで使えますか？",
+    "tk.badge1": "TikTok LIVE・9:16 縦",
+    "tk.badge2": "SOOP・CHZZK・Twitch・16:9",
+    "tk.badge3": "OBS・PRISM ライブ出力",
+    "tk.badge4": "配信後のリール・ショート・クリップ保存",
     "tk.c1.n": "ネオン・ボス", "tk.c1.s": "15秒・3カット・シティネオン",
     "tk.c2.n": "ロイヤルプリンセス", "tk.c2.s": "15秒・3カット・宮殿セレモニー",
     "tk.c3.n": "ギフト爆撃", "tk.c3.s": "15秒・3カット・ギフトとトロフィー",
@@ -372,8 +387,8 @@ const DICT = {
     "pr.vat": "表示価格はすべて税別 · 韓国電子税金計算書の発行可",
     "vat": "（税別）",
 
-    "tkA.name": "A · TikTokライブリアクション",
-    "tkA.sub": "9:16縦・15〜25秒",
+    "tkA.name": "A · 投げ銭・サブスクのリアクション",
+    "tkA.sub": "TikTok・SOOP・CHZZK・Twitch・YouTube Live",
     "tkA.r1.n": "ベーシック", "tkA.r1.s": "15秒（3カット）・プリセット10種から1つ・ニックネームと文言の差し替え", "tkA.r1.r": "無料修正1回・追加15,000ウォン（税別）", "tkA.r1.p": "49,000ウォン",
     "tkA.r2.n": "スタンダード", "tkA.r2.s": "15秒（3カット）・カスタム演出", "tkA.r2.r": "無料修正2回・追加20,000ウォン（税別）", "tkA.r2.p": "79,000ウォン",
     "tkA.r3.n": "プレミアム", "tkA.r3.s": "25秒（5カット）・フルカスタム・AI BGM込み", "tkA.r3.r": "無料修正5回・追加25,000ウォン（税別）", "tkA.r3.p": "119,000ウォン",
@@ -457,16 +472,16 @@ const DICT = {
 
 const META = {
   ko: {
-    title: "커튼콜 스튜디오 — 틱톡 라이브 리액션 · 웨딩 AI 모션 영상",
-    desc: "후원이 터지는 순간, 방송을 압도하는 15초. 틱톡 라이브 9:16 실시간 리액션 영상과 웨딩 AI 모션 영상을 10년 차 프로 스튜디오 엔지니어·프로듀서가 직접 제작합니다. 에이전시·웨딩업체 B2B 제휴."
+    title: "커튼콜 스튜디오 — 라이브 후원·구독 리액션 · 웨딩 AI 모션 영상",
+    desc: "후원이 터지는 순간, 방송을 압도하는 15초. 라이브 후원·구독 리액션 영상(틱톡 라이브 9:16, SOOP·치지직·트위치·유튜브 라이브 16:9)과 웨딩 AI 모션 영상을 10년 차 프로 스튜디오 엔지니어·프로듀서가 직접 제작합니다. 에이전시·웨딩업체 B2B 제휴."
   },
   en: {
-    title: "Curtain Call Studio — TikTok live reactions & wedding AI motion films",
-    desc: "Fifteen seconds that own the stream. 9:16 real-time reaction clips for TikTok LIVE and AI motion films for weddings, designed and finished by studio engineers and producers with ten years in the room."
+    title: "Curtain Call Studio — live tip and subscription reactions & wedding AI motion films",
+    desc: "Fifteen seconds that own the stream. Live tip and subscription reaction clips for TikTok LIVE (9:16), SOOP, CHZZK, Twitch and YouTube Live (16:9), plus AI motion films for weddings — designed and finished by studio engineers and producers with ten years in the room."
   },
   ja: {
-    title: "カーテンコールスタジオ — TikTokライブリアクション・ウェディングAIモーション",
-    desc: "投げ銭が弾ける瞬間、配信を圧倒する15秒。TikTokライブ向け9:16リアルタイム・リアクション動画とウェディングAIモーション動画を、現役10年以上のスタジオエンジニア・プロデューサーが制作します。"
+    title: "カーテンコールスタジオ — ライブ投げ銭リアクション・ウェディングAIモーション",
+    desc: "投げ銭が弾ける瞬間、配信を圧倒する15秒。ライブ投げ銭・サブスクのリアクション動画（TikTok LIVE 9:16、SOOP・CHZZK・Twitch・YouTube Live 16:9）とウェディングAIモーション動画を、現役10年以上のスタジオエンジニア・プロデューサーが制作します。"
   }
 };
 
@@ -591,38 +606,31 @@ function setToggle(toggle, playing) {
 }
 
 function initVideos() {
-  const heroToggle = document.getElementById("heroToggle");
-  const heroVideo = document.getElementById("heroVideo");
   const wedToggle = document.getElementById("wedToggle");
   const wedVideo = document.getElementById("wedVideo");
 
-  const pairs = [[heroVideo, heroToggle], [wedVideo, wedToggle]];
-
-  pairs.forEach(([video, toggle]) => {
-    if (!video || !toggle) return;
-
+  if (wedVideo && wedToggle) {
     if (reduceMotion()) {
-      video.removeAttribute("autoplay");
-      video.pause();
-      setToggle(toggle, false);
-      toggle.hidden = true;
-      return;
+      wedVideo.removeAttribute("autoplay");
+      wedVideo.pause();
+      setToggle(wedToggle, false);
+      wedToggle.hidden = true;
+    } else {
+      wedVideo.addEventListener("pause", () => setToggle(wedToggle, false));
+      wedVideo.addEventListener("play", () => setToggle(wedToggle, true));
+
+      wedToggle.addEventListener("click", () => {
+        if (wedVideo.paused) {
+          manualPaused.delete(wedVideo);
+          playVideo(wedVideo, wedToggle);
+        } else {
+          manualPaused.add(wedVideo);
+          wedVideo.pause();
+          setToggle(wedToggle, false);
+        }
+      });
     }
-
-    video.addEventListener("pause", () => setToggle(toggle, false));
-    video.addEventListener("play", () => setToggle(toggle, true));
-
-    toggle.addEventListener("click", () => {
-      if (video.paused) {
-        manualPaused.delete(video);
-        playVideo(video, toggle);
-      } else {
-        manualPaused.add(video);
-        video.pause();
-        setToggle(toggle, false);
-      }
-    });
-  });
+  }
 
   // Work clips: play only while on screen.
   const clips = Array.from(document.querySelectorAll("video[data-autoplay]"));
@@ -648,29 +656,10 @@ function initVideos() {
 
   clips.forEach((video) => io.observe(video));
 
-  // The hero film pauses off screen and resumes when it comes back,
-  // unless the visitor paused it themselves.
-  if (heroVideo) {
-    const heroIo = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) {
-            heroVideo.pause();
-          } else if (!manualPaused.has(heroVideo)) {
-            playVideo(heroVideo, heroToggle);
-          }
-        });
-      },
-      { threshold: 0.05 }
-    );
-    heroIo.observe(heroVideo);
-  }
-
   document.addEventListener("visibilitychange", () => {
     if (document.hidden) {
-      [heroVideo, wedVideo, ...clips].forEach((v) => v && !v.paused && v.pause());
+      [wedVideo, ...clips].forEach((v) => v && !v.paused && v.pause());
     } else {
-      if (heroVideo && isOnScreen(heroVideo) && !manualPaused.has(heroVideo)) playVideo(heroVideo, heroToggle);
       if (wedVideo && isOnScreen(wedVideo) && !manualPaused.has(wedVideo)) playVideo(wedVideo, wedToggle);
       clips.forEach((v) => { if (isOnScreen(v)) playVideo(v, null); });
     }
