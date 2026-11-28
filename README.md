@@ -23,7 +23,15 @@ robots.txt, sitemap.xml
 
 ## GitHub Pages
 
-Settings → Pages → Source: `Deploy from a branch` / Branch: `main` / Folder: `/ (root)`.
+Pages는 **`gh-pages` 브랜치(root)** 를 배포 소스로 사용합니다.
+(`gh-pages` 브랜치 푸시로 자동 활성화됨 — GitHub 앱 토큰에 `pages` 권한이 없어 API로는 켤 수 없었습니다.)
+
+수정 사항을 반영할 때:
+
+    git push origin main
+    git push origin main:gh-pages
+
+또는 Settings → Pages에서 Source를 `Deploy from a branch` → `main` / `/ (root)`로 바꿔도 됩니다.
 
 - 현재 주소: https://adnmusic2018-sketch.github.io/curtaincallstudio-web/
 - **CNAME 파일은 넣지 않았습니다.** 도메인 연결 시점에 추가하세요.
