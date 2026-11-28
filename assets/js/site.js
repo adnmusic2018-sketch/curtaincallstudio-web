@@ -475,8 +475,8 @@ const DICT = {
 
 const META = {
   ko: {
-    title: "커튼콜 스튜디오 — 라이브 후원·구독 리액션 · 웨딩 AI 모션 영상",
-    desc: "후원이 터지는 순간, 방송을 압도하는 15초. 라이브 후원·구독 리액션 영상(틱톡 라이브 9:16, SOOP·치지직·트위치·유튜브 라이브 16:9)과 웨딩 AI 모션 영상을 10년 차 프로 스튜디오 엔지니어·프로듀서가 직접 제작합니다. 에이전시·웨딩업체 B2B 제휴."
+    title: "커튼콜 스튜디오 (Curtain Call Studio) | AI 웨딩 식전영상 · 라이브 후원 리액션 영상",
+    desc: "커튼콜 스튜디오(Curtain Call Studio) — AI 웨딩 식전영상과 라이브 후원·구독 리액션 영상(틱톡 라이브 9:16, SOOP·치지직·트위치·유튜브 라이브 16:9)을 10년 차 프로 스튜디오 엔지니어·프로듀서가 직접 제작합니다. 웨딩업체·에이전시 B2B 제휴."
   },
   en: {
     title: "Curtain Call Studio — live tip and subscription reactions & wedding AI motion films",
