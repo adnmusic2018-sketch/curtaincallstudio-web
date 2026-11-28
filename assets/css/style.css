@@ -485,8 +485,8 @@ html[lang="en"] .price-block__title{font-family:var(--serif-en);font-size:clamp(
   margin-top:18px;
 }
 html[lang="en"] .tier__name{font-family:var(--serif-en);font-size:clamp(24px,2.4vw,30px)}
-.tier__spec{margin-top:12px;font-size:13px;line-height:1.75;color:var(--bone-dim);max-width:30ch}
-.tier__rev{margin-top:10px;font-size:11.5px;line-height:1.7;color:var(--faint)}
+.tier__spec{margin-top:12px;font-size:13px;line-height:1.75;color:var(--bone-dim);max-width:30ch;word-break:keep-all}
+.tier__rev{margin-top:10px;font-size:11.5px;line-height:1.7;color:var(--faint);word-break:keep-all}
 .tier__price{
   margin-top:auto;padding-top:26px;
   display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;
