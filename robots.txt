@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adnmusic2018-sketch.github.io/curtaincallstudio-web/sitemap.xml
