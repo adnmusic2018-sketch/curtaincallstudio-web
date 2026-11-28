@@ -58,20 +58,18 @@ Pages는 **`gh-pages` 브랜치(root)** 를 배포 소스로 사용합니다.
     git push origin main
     git push origin main:gh-pages
 
-- 현재 주소: https://adnmusic2018-sketch.github.io/curtaincallstudio-web/
-- **CNAME 파일은 넣지 않았습니다.** 도메인 연결 시점에 추가하세요.
+- 현재 주소: **https://curtaincallstudio.com/** (Cloudflare Registrar 등록 · 2026-11-28, 만료 2027-11-28)
 
-## 도메인(curtaincallstudio.com) 연결 시 할 일
+## 도메인 연결 상태 (2026-11-28 완료)
 
-1. 도메인 등록업체 DNS에 GitHub Pages 레코드 추가
-   - A: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-   - CNAME: `www` → `adnmusic2018-sketch.github.io`
-2. 저장소에 `curtaincallstudio.com` 내용의 `CNAME` 파일 추가 (또는 Settings → Pages → Custom domain)
-3. `Enforce HTTPS` 체크
-4. 아래 값을 새 도메인으로 교체
-   - `index.html`의 `link rel=canonical`, `og:url`, `og:image`, `twitter:image`, JSON-LD `url`·`image`
-   - `robots.txt`의 `Sitemap:`, `sitemap.xml`의 `loc`
-5. 도메인 구매 시 Framer(adnmusic.framer.website) → 새 사이트로 링크 교체
+- DNS (Cloudflare, 두 레코드 모두 **DNS only / 프록시 OFF**)
+   - A `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+   - CNAME `www` → `adnmusic2018-sketch.github.io`
+- 저장소 `CNAME` 파일 = `curtaincallstudio.com` (푸시하면 Pages 커스텀 도메인이 그 값으로 설정됨)
+- Pages: Custom domain `curtaincallstudio.com`, DNS check successful, **Enforce HTTPS ON**, 인증서(Let's Encrypt) 발급 완료
+- canonical·og:url·og:image·twitter:image·JSON-LD, `robots.txt`, `sitemap.xml` 모두 `https://curtaincallstudio.com/` 기준으로 교체됨
+- `www` 접속과 `http` 접속은 각각 `https://curtaincallstudio.com/`로 301
+- 남은 것: Framer(adnmusic.framer.website) 등 외부 링크 교체
 
 ## 단가 기준
 
