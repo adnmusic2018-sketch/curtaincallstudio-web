@@ -23,7 +23,7 @@ const DICT = {
     "hero.t1": "당신이 필요한 모든 영상 제작,",
     "hero.t2": "감사도 고마움도 행복도",
     "hero.t3": "커튼콜과 함께해요.",
-    "hero.lead": "라이브 후원·구독 리액션(TikTok·SOOP·치지직·Twitch)부터 웨딩 AI 모션 필름까지 한 곳에서 완성합니다.",
+    "hero.lead": "틱톡 후원 영상·틱톡 MVP 영상, 치지직·숲(SOOP) 후원 영상, 라방 대기 영상부터 AI 웨딩 영상·모바일 청첩장 영상까지 한 곳에서 완성합니다.",
     "hero.cta1": "작업물 보기",
     "hero.cta2": "단가 보기",
     "hero.meta1": "10년+ 현업 스튜디오 엔지니어·프로듀서",
@@ -48,7 +48,7 @@ const DICT = {
     "badge.sample": "SAMPLE · CURTAIN CALL",
     "tk.label": "LIVE REACTION",
     "tk.title": "후원도 구독도,<br>화면이 먼저 반응합니다.",
-    "tk.desc": "후원 규모와 채널 성격에 맞춰 콘셉트를 고릅니다. TikTok 라이브는 9:16 세로, SOOP, 치지직, 트위치, 유튜브 라이브는 16:9 가로로 맞춰 같은 방식으로 제작합니다. 아래 클립은 실제 납품본에서 잘라낸 무음 루프이며, 모든 작업물에는 무단 도용 방지용 샘플 표기가 들어갑니다.",
+    "tk.desc": "후원 규모와 채널 성격에 맞춰 콘셉트를 고릅니다. 틱톡 후원 영상(틱톡 MVP 영상)은 9:16 세로, 치지직·숲(SOOP)·트위치·유튜브 라이브 후원 영상은 16:9 가로로 맞춰 같은 방식으로 제작합니다. 방송 전후 화면에 쓰는 라방 대기 영상도 같은 규격으로 납품합니다. 아래 클립은 실제 납품본에서 잘라낸 무음 루프이며, 모든 작업물에는 무단 도용 방지용 샘플 표기가 들어갑니다.",
     "tk.where": "어디에 쓰나요?",
     "tk.badge1": "TikTok LIVE · 9:16 세로",
     "tk.badge2": "SOOP · 치지직 · Twitch · 16:9",
@@ -67,7 +67,7 @@ const DICT = {
 
     "wd.label": "WEDDING MOTION",
     "wd.title": "사진 한 장,<br>그날의 공기로 돌아옵니다.",
-    "wd.desc": "스냅 사진에 미세한 모션과 카메라 무빙을 입혀 다음 장면으로 자연스럽게 넘기는 웨딩 모션 영상. 스드메·본식스냅·플래너 업체 납품용으로 제작합니다.",
+    "wd.desc": "스냅 사진에 미세한 모션과 카메라 무빙을 입혀 다음 장면으로 자연스럽게 넘기는 웨딩 모션 영상. AI 웨딩 영상과 웨딩 식전 영상, 모바일 청첩장 영상으로 쓰이며, 스드메·본식스냅·플래너 업체 납품용으로 제작합니다.",
     "wd.c1.n": "리빙 스냅", "wd.c1.s": "20초 · 실사 스냅 미세 모션",
     "wd.c2.n": "아날로그 웨딩 필름", "wd.c2.s": "20초 · 필름 그레인 감성",
     "wd.c3.n": "시네마틱 로맨스", "wd.c3.s": "20초 · 영화적 카메라 무빙",
@@ -158,6 +158,7 @@ const DICT = {
     "ft.tagline": "틱톡 라이브 리액션 · 웨딩 AI 모션 영상 스튜디오",
     "ft.biz": "커튼콜 스튜디오 (운영: 에이디엔뮤직) · 대표 염창준 · 사업자등록번호 156-38-00645 · 경기 구리시 장자대로1번길 8-9 B1 (교문동)",
     "ft.vat": "전 금액 부가세 별도 · 전자세금계산서 발행 가능",
+    "ft.areas": "틱톡 후원·MVP 영상 · 치지직·숲(SOOP) 후원 영상 · 라방 대기 영상 · AI 웨딩 영상·웨딩 식전 영상 · 모바일 청첩장 영상 · 스냅 사진 모션 영상 · 운영 에이디엔뮤직(ADN MUSIC STUDIO)",
     "ft.rights": "© 2026 CURTAIN CALL STUDIO. All rights reserved.",
     "ft.top": "맨 위로"
   },
@@ -178,7 +179,7 @@ const DICT = {
     "hero.t1": "Every video you need —",
     "hero.t2": "gratitude, appreciation, and joy,",
     "hero.t3": "with Curtain Call.",
-    "hero.lead": "From live tip and subscription reaction films (TikTok, SOOP, CHZZK, Twitch) to wedding AI motion films — all in one studio.",
+    "hero.lead": "From TikTok tip clips and TikTok MVP clips to CHZZK and SOOP live tip clips, pre-show standby clips and AI wedding films — finished in one studio.",
     "hero.cta1": "See the work",
     "hero.cta2": "View pricing",
     "hero.meta1": "10+ years in working studios",
@@ -203,7 +204,7 @@ const DICT = {
     "badge.sample": "SAMPLE · CURTAIN CALL",
     "tk.label": "LIVE REACTION",
     "tk.title": "A tip or a new sub,<br>the screen reacts first.",
-    "tk.desc": "Pick the concept that fits the size of the tip and the tone of the channel. TikTok LIVE is cut 9:16 vertical, while SOOP, CHZZK, Twitch and YouTube Live are cut 16:9 landscape — the same process either way. The clips below are silent loops cut from delivered masters; every portfolio piece carries a sample mark so it cannot be reused as-is.",
+    "tk.desc": "Pick the concept that fits the size of the tip and the tone of the channel. TikTok tip clips (the ones made for TikTok MVP moments) are cut 9:16 vertical, while CHZZK, SOOP, Twitch and YouTube Live tip clips are cut 16:9 landscape — the same process either way. Standby clips that run before and after a stream use the same specs. The clips below are silent loops cut from delivered masters; every portfolio piece carries a sample mark so it cannot be reused as-is.",
     "tk.where": "Where does it run?",
     "tk.badge1": "TikTok LIVE · 9:16 vertical",
     "tk.badge2": "SOOP · CHZZK · Twitch · 16:9",
@@ -222,7 +223,7 @@ const DICT = {
 
     "wd.label": "WEDDING MOTION",
     "wd.title": "One photograph,<br>back to the air of that day.",
-    "wd.desc": "Delicate motion and camera movement layered onto snap photos, flowing into the next frame. Made for delivery through wedding studios, snap photographers and planners.",
+    "wd.desc": "Delicate motion and camera movement layered onto snap photos, flowing into the next frame — made as AI wedding films, pre-ceremony wedding films and mobile invitation videos, for delivery through wedding studios, snap photographers and planners.",
     "wd.c1.n": "Living Snap", "wd.c1.s": "20s · subtle motion on live snaps",
     "wd.c2.n": "Analog Wedding Film", "wd.c2.s": "20s · film grain mood",
     "wd.c3.n": "Cinematic Romance", "wd.c3.s": "20s · cinematic camera moves",
@@ -313,6 +314,7 @@ const DICT = {
     "ft.tagline": "TikTok live reactions · wedding AI motion films",
     "ft.biz": "Curtain Call Studio (operated by ADN Music) · CEO Yeom Chang-jun · Business Registration No. 156-38-00645 · 8-9 Jangja-daero 1beon-gil, B1, Guri-si, Gyeonggi-do, Korea",
     "ft.vat": "All prices exclude VAT · Korean electronic tax invoice available",
+    "ft.areas": "TikTok tip and MVP clips · CHZZK and SOOP live tip clips · stream standby clips · AI wedding and pre-ceremony films · mobile invitation videos · snap-photo motion films · operated by 에이디엔뮤직 (ADN MUSIC STUDIO)",
     "ft.rights": "© 2026 CURTAIN CALL STUDIO. All rights reserved.",
     "ft.top": "Back to top"
   },
@@ -333,7 +335,7 @@ const DICT = {
     "hero.t1": "あなたに必要なすべての映像制作、",
     "hero.t2": "感謝も喜びも幸せも、",
     "hero.t3": "カーテンコールとともに。",
-    "hero.lead": "投げ銭・サブスクのリアクション動画(TikTok・SOOP・CHZZK・Twitch)からウェディングAIモーションフィルムまで、一か所で仕上げます。",
+    "hero.lead": "TikTokの投げ銭動画・TikTok MVP動画、CHZZK・SOOPの投げ銭動画、配信前後の待機動画から、AIウェディング動画・モバイル招待状動画まで一か所で仕上げます。",
     "hero.cta1": "作品を見る",
     "hero.cta2": "料金を見る",
     "hero.meta1": "現役プロスタジオ歴10年以上",
@@ -358,7 +360,7 @@ const DICT = {
     "badge.sample": "SAMPLE · CURTAIN CALL",
     "tk.label": "LIVE REACTION",
     "tk.title": "投げ銭もサブスクも、<br>画面が先に反応します。",
-    "tk.desc": "投げ銭の規模とチャンネルの雰囲気に合わせてコンセプトを選べます。TikTok LIVEは9:16縦、SOOP、CHZZK、Twitch、YouTube Liveは16:9横に合わせ、同じ作り方で制作します。下のクリップは納品済みマスターから切り出した無音ループで、作品には無断転用防止のサンプル表記が入ります。",
+    "tk.desc": "投げ銭の規模とチャンネルの雰囲気に合わせてコンセプトを選べます。TikTokの投げ銭動画（TikTok MVP動画）は9:16縦、CHZZK・SOOP・Twitch・YouTube Liveの投げ銭動画は16:9横に合わせ、同じ作り方で制作します。配信前後に流す待機動画も同じ規格でお届けします。下のクリップは納品済みマスターから切り出した無音ループで、作品には無断転用防止のサンプル表記が入ります。",
     "tk.where": "どこで使えますか？",
     "tk.badge1": "TikTok LIVE・9:16 縦",
     "tk.badge2": "SOOP・CHZZK・Twitch・16:9",
@@ -377,7 +379,7 @@ const DICT = {
 
     "wd.label": "WEDDING MOTION",
     "wd.title": "写真一枚が、<br>あの日の空気に戻ります。",
-    "wd.desc": "スナップ写真に繊細なモーションとカメラワークを加え、次のカットへ自然につなぐウェディングモーション動画。式場・フォトスタジオ・プランナー様への納品向けに制作します。",
+    "wd.desc": "スナップ写真に繊細なモーションとカメラワークを加え、次のカットへ自然につなぐウェディングモーション動画。AIウェディング動画・挙式前上映動画・モバイル招待状動画として仕上げ、式場・フォトスタジオ・プランナー様への納品向けに制作します。",
     "wd.c1.n": "リビングスナップ", "wd.c1.s": "20秒・実写スナップの微細モーション",
     "wd.c2.n": "アナログ・ウェディングフィルム", "wd.c2.s": "20秒・フィルムグレインの質感",
     "wd.c3.n": "シネマティック・ロマンス", "wd.c3.s": "20秒・映画的なカメラワーク",
@@ -468,6 +470,7 @@ const DICT = {
     "ft.tagline": "TikTokライブリアクション・ウェディングAIモーションスタジオ",
     "ft.biz": "カーテンコールスタジオ（運営：ADNミュージック）・代表 ヨム・チャンジュン・事業者登録番号 156-38-00645・京畿道九里市チャンジャ大路1番ギル8-9 B1",
     "ft.vat": "表示価格はすべて税別 · 韓国電子税金計算書の発行可",
+    "ft.areas": "TikTok投げ銭・MVP動画 · CHZZK・SOOP投げ銭動画 · 配信待機動画 · AIウェディング動画・挙式前上映動画 · モバイル招待状動画 · スナップ写真モーション動画 · 運営 에이디엔뮤직（ADN MUSIC STUDIO）",
     "ft.rights": "© 2026 CURTAIN CALL STUDIO. All rights reserved.",
     "ft.top": "ページ上部へ"
   }
@@ -475,16 +478,16 @@ const DICT = {
 
 const META = {
   ko: {
-    title: "커튼콜 스튜디오 (Curtain Call Studio) | AI 웨딩 식전영상 · 라이브 후원 리액션 영상",
-    desc: "커튼콜 스튜디오(Curtain Call Studio) — AI 웨딩 식전영상과 라이브 후원·구독 리액션 영상(틱톡 라이브 9:16, SOOP·치지직·트위치·유튜브 라이브 16:9)을 10년 차 프로 스튜디오 엔지니어·프로듀서가 직접 제작합니다. 웨딩업체·에이전시 B2B 제휴."
+    title: "커튼콜 스튜디오 (Curtain Call Studio) | 틱톡 후원·MVP 영상 · 치지직·SOOP 후원 영상 · AI 웨딩 식전영상",
+    desc: "커튼콜 스튜디오(Curtain Call Studio) — 틱톡 후원 영상·틱톡 MVP 영상, 치지직·숲(SOOP) 후원 영상, 라방 대기 영상과 AI 웨딩 영상·웨딩 식전 영상·모바일 청첩장 영상·스냅 사진 모션 영상을 제작합니다. 라이브는 9:16·16:9 규격으로 납품하고, 에이디엔뮤직 스튜디오 엔지니어가 사운드까지 마감합니다. 웨딩업체·에이전시 B2B 제휴."
   },
   en: {
-    title: "Curtain Call Studio — live tip and subscription reactions & wedding AI motion films",
-    desc: "Fifteen seconds that own the stream. Live tip and subscription reaction clips for TikTok LIVE (9:16), SOOP, CHZZK, Twitch and YouTube Live (16:9), plus AI motion films for weddings — designed and finished by studio engineers and producers with ten years in the room."
+    title: "Curtain Call Studio — TikTok tip and MVP clips, CHZZK and SOOP live tip clips, wedding AI films",
+    desc: "Fifteen seconds that own the stream. TikTok tip and MVP clips, CHZZK and SOOP live tip clips, pre-show standby clips (9:16 and 16:9), plus AI wedding films, pre-ceremony wedding films, mobile invitation videos and snap-photo motion films — designed and finished by ADN Music Studio engineers with ten years in the room."
   },
   ja: {
-    title: "カーテンコールスタジオ — ライブ投げ銭リアクション・ウェディングAIモーション",
-    desc: "投げ銭が弾ける瞬間、配信を圧倒する15秒。ライブ投げ銭・サブスクのリアクション動画（TikTok LIVE 9:16、SOOP・CHZZK・Twitch・YouTube Live 16:9）とウェディングAIモーション動画を、現役10年以上のスタジオエンジニア・プロデューサーが制作します。"
+    title: "カーテンコールスタジオ — TikTok投げ銭・MVP動画、CHZZK・SOOP投げ銭動画・ウェディングAI動画",
+    desc: "投げ銭が弾ける瞬間、配信を圧倒する15秒。TikTokの投げ銭・MVP動画、CHZZK・SOOPの投げ銭動画、配信待機動画（9:16・16:9）に加え、AIウェディング動画・挙式前上映動画・モバイル招待状動画・スナップ写真モーション動画を、現役10年以上のADN MUSIC STUDIOエンジニアが制作します。"
   }
 };
 
