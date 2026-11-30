@@ -757,3 +757,139 @@ html[lang="en"] .contact-title{font-family:var(--serif-en);font-weight:400;font-
   .reveal{opacity:1;transform:none}
   html:focus-within{scroll-behavior:auto}
 }
+
+/* =====================================================================
+   HERO BRAND LOCKUP — 3D extruded wordmark (2026-11-30)
+   ===================================================================== */
+.hero-brand{
+  display:flex;
+  justify-content:center;
+  width:100%;
+  margin:clamp(-6px,0vw,0px) 0 clamp(10px,2.4vh,26px);
+}
+
+.b3{
+  --fs:clamp(46px,10.4vw,152px);
+  --depth:calc(var(--fs) * .34);
+  --rx:7deg;
+  --ry:-11deg;
+  --b3-face:
+    radial-gradient(56% 42% at 50% 12%,rgba(255,255,255,.55) 0%,rgba(255,255,255,0) 64%),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 1px,rgba(0,0,0,.045) 1px 2px),
+    linear-gradient(180deg,
+      #fffdfb 0%,#f8f3ee 8%,#d9d3cb 19%,#f5f0ea 25%,#ffffff 30%,
+      #d6d0c8 38%,#a29c94 48%,#605b55 60%,#c2bcb4 74%,#f8f3ed 85%,#8e8881 100%);
+  position:relative;
+  display:flex;
+  justify-content:center;
+  width:100%;
+  pointer-events:none;
+  -webkit-user-select:none;
+  user-select:none;
+}
+.b3__halo{
+  position:absolute;left:50%;top:50%;
+  width:min(1300px,132%);height:min(620px,260%);
+  transform:translate(-50%,-50%);
+  z-index:-1;
+  background:
+    radial-gradient(48% 46% at 50% 52%,rgba(10,10,11,.62) 0%,rgba(10,10,11,.26) 52%,rgba(10,10,11,0) 76%),
+    radial-gradient(30% 30% at 50% 60%,rgba(216,73,47,.12) 0%,rgba(216,73,47,0) 70%);
+}
+.b3__scene{
+  perspective:1900px;
+  perspective-origin:50% 42%;
+  transform-style:preserve-3d;
+}
+.b3__obj{
+  position:relative;
+  transform-style:preserve-3d;
+  transform:rotateX(var(--rx)) rotateY(var(--ry));
+}
+.b3__word{
+  position:relative;
+  display:grid;
+  transform-style:preserve-3d;
+  font-family:var(--sans);
+  font-size:var(--fs);
+  font-weight:700;
+  line-height:1.14;
+  margin-block:-.15em;
+  letter-spacing:-.012em;
+  white-space:nowrap;
+  text-align:center;
+  text-rendering:geometricPrecision;
+  font-variant-ligatures:none;
+  font-kerning:none;
+}
+.b3__x{
+  grid-area:1/1;
+  display:block;
+  transform:translateZ(calc(var(--depth) * var(--t,0)));
+}
+.b3__x--face{
+  transform:translateZ(calc(var(--depth) * .012));
+  background-image:var(--b3-face);
+  background-size:100% .95em;
+  background-position:0 .12em;
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+  -webkit-text-fill-color:transparent;
+}
+.b3__x--sheen{
+  transform:translateZ(calc(var(--depth) * .02));
+  background-image:linear-gradient(103deg,rgba(255,255,255,0) 34%,rgba(255,255,255,.8) 45%,rgba(255,255,255,.18) 51%,rgba(255,255,255,0) 59%);
+  background-size:280% 100%;
+  background-position:140% 0;
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+  -webkit-text-fill-color:transparent;
+  opacity:.4;
+  animation:b3-sweep 13s cubic-bezier(.45,0,.25,1) infinite;
+}
+@keyframes b3-sweep{
+  0%,64%{background-position:140% 0}
+  100%{background-position:-50% 0}
+}
+.b3__x--rim{
+  transform:translateZ(calc(var(--depth) * -1.14));
+  color:#d8492f;
+  filter:blur(calc(var(--fs) * .085));
+  opacity:.26;
+}
+.b3__sub{
+  margin-top:calc(var(--fs) * .26);
+  display:flex;
+  justify-content:center;
+  gap:.62em;
+  font-family:var(--sans);
+  font-size:calc(var(--fs) * .082);
+  font-weight:600;
+  letter-spacing:.52em;
+  line-height:1;
+  color:rgba(243,239,232,.66);
+  text-indent:.52em;
+}
+.b3__ground{
+  position:absolute;left:50%;bottom:calc(var(--fs) * -.04);
+  width:min(900px,78%);height:calc(var(--fs) * .2);
+  transform:translateX(-44%);
+  z-index:-1;
+  background:radial-gradient(50% 50% at 50% 50%,rgba(0,0,0,.5) 0%,rgba(0,0,0,0) 72%);
+}
+@media (max-width:900px){
+  .b3{--fs:clamp(44px,16.6vw,120px);--depth:calc(var(--fs) * .3);--rx:6deg;--ry:-9deg}
+  .b3__word{white-space:normal;max-width:100%;text-wrap:balance;line-height:.94}
+  .b3__sub{margin-top:calc(var(--fs) * .46);letter-spacing:.42em}
+  .hero-brand{margin-bottom:clamp(14px,2.4vh,24px)}
+}
+@media (prefers-reduced-motion:reduce){
+  .b3__x--sheen{animation:none}
+}
+@media (min-width:901px) and (max-height:860px){
+  .b3{--fs:clamp(44px,8.8vw,132px)}
+  .hero-top{margin-bottom:clamp(18px,3.8vh,46px)}
+  .b3__sub{margin-top:calc(var(--fs) * .2)}
+}
