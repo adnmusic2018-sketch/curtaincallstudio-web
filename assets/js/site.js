@@ -8,6 +8,17 @@
 /* ------------------------------- 1. 사전 ---------------------------------- */
 const DICT = {
   ko: {
+    "standby.jump": "방송 대기 화면 보기",
+    "standby.title": "맞춤 라이브 방송 대기 화면",
+    "standby.desc": "본인 사진이나 기존 아바타를 바탕으로, 방송 콘셉트에 어울리는 캐릭터와 배경을 한 장면에 담습니다. 닉네임과 안내 문구를 넣어 방송 시작 대기나 자리비움 화면으로 제작할 수 있습니다.",
+    "standby.note": "아래는 가상 아바타로 제작한 9:16 정지 시안입니다. 반복 영상과 가로 규격, MCN 단체 제작은 편수와 사용 환경을 확인한 뒤 견적을 안내합니다.",
+    "standby.quote": "대기 화면 견적 문의",
+    "standby.morning-cafe": "아침 카페",
+    "standby.neon-studio": "네온 작업실",
+    "standby.cloud-garden": "구름 정원",
+    "standby.midnight-garage": "심야 개러지",
+    "standby.retro-arcade": "레트로 아케이드",
+    "standby.alpine-station": "설산 관측소",
     "a11y.skip": "본문으로 바로 가기",
     "a11y.menu": "메뉴",
     "brand.sub": "스튜디오 · 에이디엔뮤직",
@@ -164,6 +175,17 @@ const DICT = {
   },
 
   en: {
+    "standby.jump": "View stream screen samples",
+    "standby.title": "Custom livestream standby screens",
+    "standby.desc": "We build a scene around your photo or existing avatar, with a mascot and backdrop that fit your channel. Add your handle and a message for a starting-soon or be-right-back screen.",
+    "standby.note": "These 9:16 stills show fictional avatars. For loops, landscape screens or agency orders, tell us how many creators you need and where the assets will be used.",
+    "standby.quote": "Request a standby screen quote",
+    "standby.morning-cafe": "Morning Café",
+    "standby.neon-studio": "Neon Studio",
+    "standby.cloud-garden": "Cloud Garden",
+    "standby.midnight-garage": "Midnight Garage",
+    "standby.retro-arcade": "Retro Arcade",
+    "standby.alpine-station": "Alpine Station",
     "a11y.skip": "Skip to content",
     "a11y.menu": "Menu",
     "brand.sub": "Studio · ADN Music",
@@ -320,6 +342,17 @@ const DICT = {
   },
 
   ja: {
+    "standby.jump": "配信待機画面のサンプルを見る",
+    "standby.title": "オーダーメイドの配信待機画面",
+    "standby.desc": "ご本人の写真や既存のアバターをもとに、配信の雰囲気に合うキャラクターと背景を一つのシーンに仕上げます。名前や案内文を入れ、配信開始前や離席中の画面を制作できます。",
+    "standby.note": "下記は架空のアバターを使った縦型9:16の静止画サンプルです。ループ動画、横型画面、事務所単位のご依頼は、点数や配信環境を伺ってお見積もりします。",
+    "standby.quote": "待機画面の見積もりを相談",
+    "standby.morning-cafe": "朝のカフェ",
+    "standby.neon-studio": "ネオンの制作室",
+    "standby.cloud-garden": "雲の庭園",
+    "standby.midnight-garage": "深夜のガレージ",
+    "standby.retro-arcade": "レトロアーケード",
+    "standby.alpine-station": "雪山の観測所",
     "a11y.skip": "本文へスキップ",
     "a11y.menu": "メニュー",
     "brand.sub": "スタジオ · ADNミュージック",

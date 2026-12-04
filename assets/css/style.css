@@ -403,6 +403,26 @@ html[lang="ja"] .hero-title{letter-spacing:-.03em}
 html[lang="en"] .work-name{font-family:var(--serif-en);font-size:19px}
 .work-spec{font-size:11.5px;color:var(--faint);letter-spacing:.01em}
 
+.standby-jump{margin-bottom:24px}
+.standby{
+  margin-top:clamp(64px,10vw,144px);
+  padding-top:clamp(24px,4vw,48px);
+  border-top:1px solid var(--line);
+  scroll-margin-top:84px;
+}
+.standby .sec-desc{max-width:780px;margin-top:18px}
+.standby .btn{margin-top:20px}
+.standby-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:clamp(22px,3vw,34px) clamp(12px,2vw,24px);
+  margin:26px 0 30px;
+}
+@media(max-width:640px){
+  .standby-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .standby-grid .work-name{font-size:14px}
+}
+
 .custom-tile{
   position:relative;
   display:flex;flex-direction:column;justify-content:space-between;
