@@ -274,7 +274,7 @@ const DICT = {
     "tk.c6.n": "Guardian Angel", "tk.c6.s": "15s · 3 cuts · wings and light",
     "tk.c7.n": "Superstar Concert", "tk.c7.s": "15s · 3 cuts · stadium lights",
     "tk.more.label": "CUSTOM",
-    "tk.more.text": "A concept that matches your channel can be built from scratch — beyond the eleven finished options, direction is designed to order.",
+    "tk.more.text": "We design custom concepts around the mood of your channel and the layout of your stream.",
     "tk.more.link": "Request a concept",
 
     "wd.label": "WEDDING MOTION",
